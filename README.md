@@ -1,5 +1,9 @@
 # AI Slop Detector
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/FeedHive/ai-slop-detector/version.svg)](https://yarkr.com/arks/feedhive/ai-slop-detector)
+<!-- yarkr:badges:end -->
+
 120 patterns that make writing read like AI slop, in 9 categories. Each pattern has a short explanation, a bad example and a plain rewrite.
 
 Give the list to your AI before it writes, or check a draft against it afterwards. To check a draft in your browser, paste it into the free [AI Slop Detector](https://www.feedhive.com/tools/ai-slop-detector).
@@ -1157,6 +1161,38 @@ Better: Tell what happened, with dates and numbers.
 "Everyone says X. They're wrong."
 
 Better: Make your claim and back it up; skip the strawman.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/feedhive/ai-slop-detector) as the ark [feedhive/ai-slop-detector](https://yarkr.com/arks/feedhive/ai-slop-detector), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync feedhive/ai-slop-detector
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:feedhive/ai-slop-detector/ai-slop-detector
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add feedhive/ai-slop-detector
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/feedhive/ai-slop-detector`.
+<!-- yarkr:install:end -->
 
 ## License
 
